@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Legends: Z-A Team Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img id="logo" src="https://upload.wikimedia.org/wikipedia/en/thumb/0/0e/Pok%C3%A9mon_Legends_Z-A_Title.png/250px-Pok%C3%A9mon_Legends_Z-A_Title.png" alt="Pokemon Legends Z-A Logo">
+        <h1>Pokémon Legends: Z-A Team Planner</h1>
+    </header>
+    <main>
+        <section id="pokemon-selection">
+            <h2>Available Pokémon</h2>
+            <div id="pokemon-list"></div>
+        </section>
+        <section id="team-display">
+            <h2>Your Team</h2>
+            <div id="team-slots"></div>
+        </section>
+        <section id="team-analysis">
+            <h2>Team Analysis</h2>
+            <div id="analysis-container">
+                <h3>Type Coverage</h3>
+                <div id="type-coverage"></div>
+                <h3>Resistances</h3>
+                <div id="resistances"></div>
+                <h3>Immunities</h3>
+                <div id="immunities"></div>
+            </div>
+        </section>
+    </main>
+    <script src="pokemon.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
